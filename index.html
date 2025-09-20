@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How To Grow Your Brain | 如何让你的大脑成长</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="bilingual-title">
+                <span class="english">How To Grow Your Brain</span>
+                <span class="chinese">如何让你的大脑成长</span>
+            </h1>
+            <div class="objective">
+                <h2 class="bilingual-subtitle">
+                    <span class="english">Objective</span>
+                    <span class="chinese">目标</span>
+                </h2>
+                <div class="bilingual-text">
+                    <p class="english">In this lesson, you'll learn how to grow and strengthen your brain so you can get better at something new.</p>
+                    <p class="chinese">在这节课中，你将学习如何发展和强化你的大脑，这样你就能在新事物上变得更好。</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Introduction Question -->
+        <section class="intro-question">
+            <h3 class="bilingual-subtitle">
+                <span class="english">What's something you're good at?</span>
+                <span class="chinese">你擅长什么？</span>
+            </h3>
+        </section>
+
+        <!-- Activity 1 -->
+        <section class="activity" id="activity1">
+            <h2 class="bilingual-subtitle">
+                <span class="english">Activity 1: Rate Yourself</span>
+                <span class="chinese">活动1：给自己评分</span>
+            </h2>
+            <div class="bilingual-text">
+                <p class="english">On a scale from 1–5, rate yourself on how good you were when you first started learning it. Then rate yourself on how good you are now.</p>
+                <p class="chinese">在1-5的评分中，给你刚开始学习时的水平评分，然后给你现在的水平评分。</p>
+            </div>
+            
+            <div class="rating-container">
+                <div class="rating-section">
+                    <h4 class="bilingual-subtitle">
+                        <span class="english">When I first started:</span>
+                        <span class="chinese">刚开始时：</span>
+                    </h4>
+                    <div class="rating-scale" id="rating-before">
+                        <button class="rating-btn" data-value="1">1</button>
+                        <button class="rating-btn" data-value="2">2</button>
+                        <button class="rating-btn" data-value="3">3</button>
+                        <button class="rating-btn" data-value="4">4</button>
+                        <button class="rating-btn" data-value="5">5</button>
+                    </div>
+                </div>
+                
+                <div class="rating-section">
+                    <h4 class="bilingual-subtitle">
+                        <span class="english">How good I am now:</span>
+                        <span class="chinese">我现在的水平：</span>
+                    </h4>
+                    <div class="rating-scale" id="rating-now">
+                        <button class="rating-btn" data-value="1">1</button>
+                        <button class="rating-btn" data-value="2">2</button>
+                        <button class="rating-btn" data-value="3">3</button>
+                        <button class="rating-btn" data-value="4">4</button>
+                        <button class="rating-btn" data-value="5">5</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="improvement-display" id="improvement-result" style="display: none;">
+                <h4 class="bilingual-subtitle">
+                    <span class="english">Your improvement:</span>
+                    <span class="chinese">你的进步：</span>
+                </h4>
+                <div id="improvement-text" class="bilingual-text"></div>
+            </div>
+        </section>
+
+        <!-- Activity 2 -->
+        <section class="activity" id="activity2">
+            <h2 class="bilingual-subtitle">
+                <span class="english">Activity 2: Watch Video</span>
+                <span class="chinese">活动2：观看视频</span>
+            </h2>
+            <div class="bilingual-text">
+                <p class="english">Watch the following video about brain growth:</p>
+                <p class="chinese">观看以下关于大脑成长的视频：</p>
+            </div>
+            <div class="video-container">
+                <a href="https://lms.secondstep.org/api/v2/launch/382754/61wSA5SoQryCv0D7A2l4wq-YPJGizGAUFIzyjEEB2YDB?theme=grade6&locale=en-US&prep=1&mode=teach&lesson=grade6-unit1-lesson02" 
+                   target="_blank" class="video-link">
+                    <div class="video-placeholder">
+                        <div class="play-button">▶</div>
+                        <div class="bilingual-text">
+                            <p class="english">Click to watch the brain growth video</p>
+                            <p class="chinese">点击观看大脑成长视频</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Activity 3 -->
+        <section class="activity" id="activity3">
+            <h2 class="bilingual-subtitle">
+                <span class="english">Activity 3: True or False Quiz</span>
+                <span class="chinese">活动3：对错测验</span>
+            </h2>
+            <div class="bilingual-text">
+                <p class="english">Read the items on the list and decide together if they are true or false.</p>
+                <p class="chinese">阅读列表中的项目，一起决定它们是对还是错。</p>
+            </div>
+            
+            <div class="quiz-container">
+                <div class="quiz-item" data-answer="false">
+                    <div class="bilingual-text">
+                        <p class="english">You are born being smart, or good at things</p>
+                        <p class="chinese">你天生就聪明，或者擅长某些事情</p>
+                    </div>
+                    <div class="quiz-buttons">
+                        <button class="quiz-btn true-btn">
+                            <span class="english">True</span>
+                            <span class="chinese">对</span>
+                        </button>
+                        <button class="quiz-btn false-btn">
+                            <span class="english">False</span>
+                            <span class="chinese">错</span>
+                        </button>
+                    </div>
+                    <div class="quiz-feedback" style="display: none;"></div>
+                </div>
+
+                <div class="quiz-item" data-answer="true">
+                    <div class="bilingual-text">
+                        <p class="english">When you practice, your brain makes new neural pathways</p>
+                        <p class="chinese">当你练习时，你的大脑会形成新的神经通路</p>
+                    </div>
+                    <div class="quiz-buttons">
+                        <button class="quiz-btn true-btn">
+                            <span class="english">True</span>
+                            <span class="chinese">对</span>
+                        </button>
+                        <button class="quiz-btn false-btn">
+                            <span class="english">False</span>
+                            <span class="chinese">错</span>
+                        </button>
+                    </div>
+                    <div class="quiz-feedback" style="display: none;"></div>
+                </div>
+
+                <div class="quiz-item" data-answer="true">
+                    <div class="bilingual-text">
+                        <p class="english">Trying new things helps your brain grow</p>
+                        <p class="chinese">尝试新事物有助于大脑成长</p>
+                    </div>
+                    <div class="quiz-buttons">
+                        <button class="quiz-btn true-btn">
+                            <span class="english">True</span>
+                            <span class="chinese">对</span>
+                        </button>
+                        <button class="quiz-btn false-btn">
+                            <span class="english">False</span>
+                            <span class="chinese">错</span>
+                        </button>
+                    </div>
+                    <div class="quiz-feedback" style="display: none;"></div>
+                </div>
+
+                <div class="quiz-item" data-answer="false">
+                    <div class="bilingual-text">
+                        <p class="english">When you make a mistake, some of your neural pathways break down</p>
+                        <p class="chinese">当你犯错时，你的一些神经通路会被破坏</p>
+                    </div>
+                    <div class="quiz-buttons">
+                        <button class="quiz-btn true-btn">
+                            <span class="english">True</span>
+                            <span class="chinese">对</span>
+                        </button>
+                        <button class="quiz-btn false-btn">
+                            <span class="english">False</span>
+                            <span class="chinese">错</span>
+                        </button>
+                    </div>
+                    <div class="quiz-feedback" style="display: none;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activity 4 -->
+        <section class="activity" id="activity4">
+            <h2 class="bilingual-subtitle">
+                <span class="english">Activity 4: Brain Growth Reflection</span>
+                <span class="chinese">活动4：大脑成长反思</span>
+            </h2>
+            <div class="bilingual-text">
+                <p class="english">What are some things you're doing in your life right now to help grow your brain?</p>
+                <p class="chinese">你现在在生活中做哪些事情来帮助大脑成长？</p>
+            </div>
+        </section>
+
+        <!-- Activity 5 -->
+        <section class="activity" id="activity5">
+            <h2 class="bilingual-subtitle">
+                <span class="english">Activity 5: Counting Challenge</span>
+                <span class="chinese">活动5：数数挑战</span>
+            </h2>
+            <div class="bilingual-text">
+                <p class="english">Count numbers in a circle, skip multiples of 7 and numbers ending with unit digit 7</p>
+                <p class="chinese">围成圆圈数数，跳过7的倍数和个位数是7的数字</p>
+            </div>
+            
+            <div class="counting-game">
+                <div class="game-controls">
+                    <button id="start-counting">
+                        <span class="english">Start Counting</span>
+                        <span class="chinese">开始数数</span>
+                    </button>
+                    <button id="reset-counting">
+                        <span class="english">Reset</span>
+                        <span class="chinese">重置</span>
+                    </button>
+                </div>
+                <div class="counting-display">
+                    <div class="current-number" id="current-number">1</div>
+                    <div class="counting-sequence" id="counting-sequence"></div>
+                </div>
+                <div class="counting-controls" id="counting-controls" style="display: none;">
+                    <button id="next-number">
+                        <span class="english">Next Number</span>
+                        <span class="chinese">下一个数字</span>
+                    </button>
+                    <button id="skip-number">
+                        <span class="english">Skip (7 or multiple of 7)</span>
+                        <span class="chinese">跳过（7或7的倍数）</span>
+                    </button>
+                </div>
+                <div class="game-feedback" id="game-feedback"></div>
+            </div>
+        </section>
+
+        <!-- Activity 6 -->
+        <section class="activity" id="activity6">
+            <h2 class="bilingual-subtitle">
+                <span class="english">Activity 6: Weekly Practice Goal</span>
+                <span class="chinese">活动6：每周练习目标</span>
+            </h2>
+            <div class="bilingual-text">
+                <p class="english">What's something you want to practice this week?</p>
+                <p class="chinese">这周你想练习什么？</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
